@@ -1,0 +1,32 @@
+.app-header-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.app-header-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 6px;
+  background: var(--turmeric-pale);
+  border-radius: 3px;
+  z-index: -1;
+}
+
+.chip {
+  border: 1px solid var(--border);
+  background: var(--card);
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+}
+
+.chip:hover {
+  border-color: var(--turmeric);
+  background: var(--turmeric-pale);
+  transform: translateY(-1px);
+}
+
+.chip:active {
+  transform: translateY(0);
+}
